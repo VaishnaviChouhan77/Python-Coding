@@ -1,4 +1,4 @@
-#  lecture 1
+# lecture 1
 # ------------arimetic operators------------
 a = 6
 b = 8
@@ -27,19 +27,29 @@ print(a <= b)
 
 
 #-----------------assignment opperators-------------
-num = 10
-num += 5
-print(num)
-num -= 5
-print(num)
-num *= 5
-print(num)
-num /= 5
-print(num)
-num %= 5
-print(num)
-num **= 5
-print(num)
+num1 = 10
+num1 += 5
+print(num1)
+
+num2 = 10
+num2 -= 5
+print(num2)
+
+num3 = 10
+num3 *= 5
+print(num3)
+
+num4 = 10
+num4 /= 5
+print(num4)
+
+num5 = 10
+num5 %= 5
+print(num5)
+
+num6 = 10
+num6 **= 5
+print(num6)
 
 
 
@@ -97,4 +107,5 @@ print("area =", side * 2)
 a = float(input("enter first:"))
 b = float(input("enter second:"))
 
-print("avg =", (a + b)/2)
+print("avg =", (a + b)/2) 
+# ............................end...........................
